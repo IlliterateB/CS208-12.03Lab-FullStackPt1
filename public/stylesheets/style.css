@@ -1,8 +1,31 @@
 body {
   padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  font: 14px "Times New Roman", Times, serif;
 }
 
 a {
   color: #00B7FF;
+}
+
+p {
+  font-size: 14px;
+  color:rgb(202, 255, 181);
+}
+button {
+  background-color: #0075a3;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+span {
+  font-size: 18px;
+  color: #cacaca;
 }

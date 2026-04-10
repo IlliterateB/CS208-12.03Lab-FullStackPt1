@@ -1,0 +1,17 @@
+extends layout
+
+block content
+  h1 Edit Task Description
+  p Current task: 
+    strong= todo.task
+  
+  form(method='POST' action='/update')
+    input(type='hidden', name='id', value=todo.id)
+    
+    div(style='margin: 20px 0;')
+      label(for='task') New Task Description:
+      input(type='text', name='task', id='task', value=todo.task, required, style='width: 100%; padding: 8px; margin-top: 5px;')
+    
+    div(style='margin-top: 15px;')
+      button(type='submit', style='padding: 8px 15px; margin-right: 10px;') Save Changes
+      a(href='/', style='padding: 8px 15px; background: #ccc; color: #333; text-decoration: none; border-radius: 4px;') Cancel

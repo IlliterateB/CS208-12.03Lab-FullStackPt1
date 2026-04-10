@@ -14,6 +14,11 @@ block content
       form(method='POST' action='/delete')
         input(type='hidden', name='id', value=val.id)
         button(type='submit') Delete
+      form(method='GET' action='/change/' + val.id)
+        button(type='submit') Change Description
+      form(method='POST' action='/complete') 
+        input(type='hidden', name='id', value=val.id)
+        button(type='submit') Mark Complete
 
   hr
   h2 Add a new task
